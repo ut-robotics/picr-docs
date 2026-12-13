@@ -405,7 +405,7 @@ Start the timer.
 
 [source,c,tabsize=2]
 ----
-HAL_TIM_Base_Start_IT(&htim7);
+HAL_TIM_Base_Start(&htim7);
 ----
 
 Use delay function to generate pulse.
